@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function isPalindrome(input) {
+    
+    let cleanedInput = input.replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
+
+    let reversedInput = cleanedInput.split('').reverse().join('');
+
+  
+    if (cleanedInput === reversedInput) {
+        return "Palindrome";
+    } else {
+        return "Not a Palindrome";
+    }
+}
+
+
+let userInput = prompt("Enter a word or sentence to check if it's a palindrome:");
+let result = isPalindrome(userInput);
+alert(result);
+    </script>
+    
+</body>
+</html>

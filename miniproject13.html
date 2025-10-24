@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function generateUsername(firstName, lastName) {
+    // Take first 3 letters of first and last name
+    let firstPart = firstName.slice(0, 3).toLowerCase();
+    let lastPart = lastName.slice(0, 3).toLowerCase();
+
+    // Generate a random number between 100 and 999
+    let randomNumber = Math.floor(Math.random() * 900) + 100;
+
+    // Combine to create username
+    let username = firstPart + lastPart + randomNumber;
+    return username;
+}
+
+// Example usage
+let firstName = prompt("Enter your first name:");
+let lastName = prompt("Enter your last name:");
+
+let username = generateUsername(firstName, lastName);
+alert("Your generated username is: " + username);
+    </script>
+</body>
+</html>

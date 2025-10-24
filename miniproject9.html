@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    function calculateGrade() {
+      // Get values from input fields
+      let math = parseFloat(document.getElementById('math').value) || 0;
+      let science = parseFloat(document.getElementById('science').value) || 0;
+      let english = parseFloat(document.getElementById('english').value) || 0;
+      let history = parseFloat(document.getElementById('history').value) || 0;
+      let computer = parseFloat(document.getElementById('computer').value) || 0;
+
+      // Calculate total and average
+      let total = math + science + english + history + computer;
+      let average = total / 5;
+
+      // Determine grade
+      let grade = "";
+      if (average >= 90) grade = "A";
+      else if (average >= 75) grade = "B";
+      else if (average >= 50) grade = "C";
+      else grade = "F";
+
+      // Display result
+      document.getElementById("result").innerHTML = `
+        Total Marks: ${total} <br>
+        Average Marks: ${average.toFixed(2)} <br>
+        Grade: <strong>${grade}</strong>
+      `;
+    }
+  </script>
+</body>
+</html>
+</body>
+</html>
